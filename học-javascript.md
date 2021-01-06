@@ -29,10 +29,10 @@ https://www.sololearn.com/learning/1024
 ### https://www.packtpub.com/product/learn-javascript-core-fundamentals-to-create-your-own-web-applications-video/9781838824754
 ### https://www.guru99.com/interactive-javascript-tutorials.html
 ### https://www.tutorialrepublic.com/javascript-tutorial/
-### 
-### 
-### 
-### 
+### https://www.freecodecamp.org/news/best-javascript-tutorial/
+### https://github.com/javascript-tutorial
+### https://javascript30.com/
+### https://beginnerjavascript.com/
 ### 
 ### 
 ### 
