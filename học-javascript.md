@@ -1,4 +1,5 @@
 javascript module , javascript design pattern
+### https://www.javascripttutorial.net/
 ### codecademy 
 https://www.codecademy.com/learn/introduction-to-javascript
 ### w3school
@@ -24,5 +25,25 @@ https://www.sololearn.com/learning/1024
 ### https://www.programiz.com/javascript
 ### https://learnjavascript.today/
 ### https://www.khanacademy.org/computing/computer-programming/programming
+### https://stackify.com/learn-javascript-tutorials/
+### https://www.packtpub.com/product/learn-javascript-core-fundamentals-to-create-your-own-web-applications-video/9781838824754
+### https://www.guru99.com/interactive-javascript-tutorials.html
+### https://www.tutorialrepublic.com/javascript-tutorial/
 ### 
 ### 
+### 
+### 
+### 
+### 
+### 
+### 
+### 
+
+
+
+
+
+
+
+
+
