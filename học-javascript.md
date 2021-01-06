@@ -33,7 +33,7 @@ https://www.sololearn.com/learning/1024
 ### https://github.com/javascript-tutorial
 ### https://javascript30.com/
 ### https://beginnerjavascript.com/
-### 
+### https://hackernoon.com/10-websites-to-learn-javascript-for-beginners-31e13bbdbb5c
 ### 
 ### 
 ### 
