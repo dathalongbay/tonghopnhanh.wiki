@@ -15,3 +15,14 @@ https://www.learn-js.org/
 https://www.tutorialspoint.com/javascript/index.htm
 ### https://www.sololearn.com/learning/1024
 https://www.sololearn.com/learning/1024
+### https://hackr.io/tutorials/learn-javascript
+### https://play.google.com/store/apps/details?id=com.sololearn.javascript&hl=vi&gl=US
+### https://www.freecodecamp.org/
+### https://eloquentjavascript.net/
+### https://www.javascript.com/learn/strings
+### https://www.javatpoint.com/javascript-tutorial
+### https://www.programiz.com/javascript
+### https://learnjavascript.today/
+### https://www.khanacademy.org/computing/computer-programming/programming
+### 
+### 
