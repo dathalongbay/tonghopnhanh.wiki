@@ -9,3 +9,9 @@ https://developer.mozilla.org/vi/docs/Learn/JavaScript
 https://learnjavascript.online/
 ### https://javascript.info/
 https://javascript.info/
+### https://www.learn-js.org/
+https://www.learn-js.org/
+### https://www.tutorialspoint.com/javascript/index.htm
+https://www.tutorialspoint.com/javascript/index.htm
+### https://www.sololearn.com/learning/1024
+https://www.sololearn.com/learning/1024
